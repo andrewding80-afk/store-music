@@ -6,8 +6,8 @@
     "music": "Paul Mauriat and Friends",
     "music_held": null,
     "nameless_pending": false,
-    "paused_held": false,
-    "playing": true,
+    "paused_held": true,
+    "playing": false,
     "set": {
       "Bedroom": 13,
       "Dressing Room": 13,
