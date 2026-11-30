@@ -1,17 +1,14 @@
 {
-  "ok": false,
-  "result": "SOMETHING NEEDS ATTENTION",
+  "ok": true,
+  "result": "4 changes made",
   "stores_switched_on_but_unreachable": [],
-  "problems": [
-    "Central Harlem, 370 Malcolm X (one speaker, Dining Room): COULD NOT REACH SONOS",
-    "Hell's Kitchen, 354 West 44th (left and right pair): COULD NOT REACH SONOS"
-  ],
+  "problems": [],
   "group_found_by_speaker": "home, west-harlem, central-harlem, hells-kitchen",
   "not_protected": "",
   "token_ages": "home:85.1d, west-harlem:81.3d, central-harlem:80.4d, hells-kitchen:82.3d",
-  "run": "8438",
-  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/46338174819",
-  "output_tail": "Store music check, 2026-11-29 21:00\nMode: LIVE, changes will be made\n\n  Home (TV Room + 4)\n    the group had changed, found it again by its speaker: RINCON_B8E937E4BFAE01400:1687050710 is now RINCON_B8E937E4BFAE01400:1687050730\n    should be: Paul Mauriat and Friends  at its own level per speaker   (Sunday evening, 18:00 to 23:00, using number 4 of 7 in this round, today)\n    each speaker: Bedroom 13, Dressing Room 13, Kitchen 15, Sunroom 9, TV Room 0\n    actually: Paul Mauriat and Friends  (not playing)\n    paused by hand today, so it stays off until midnight\n\n  West Harlem, 3600 Broadway\n    the group had changed, found it again by its speaker: RINCON_347E5C15456601400:2474565580 is now RINCON_38420B6A9E1001400:1628056973\n    should be: Feel Good Instrumental Jazz Mix  at its own level per speaker   (Last service, 21:00 to 23:00, using number 3 of 5 in this round, today)\n    each speaker: Dining Room 2 34\n    actually: Dinner Jazz  (playing)\n    faded down over about 10 seconds\n    music: changed to 'Feel Good Instrumental Jazz Mix', starting from silence\n    faded up over about 20 seconds to: Dining Room 2 34\n    volume: all 1 speakers already correct\n\n  Central Harlem, 370 Malcolm X (one speaker, Dining Room)\n    the group had changed, found it again by its speaker: RINCON_347E5CC00C2401400:608897090 is now RINCON_347E5CC00C2401400:2510551628\n    should be: Smooth Jazz & Soul R&B Instrumentals  at volume 32   (Last service, 21:00 to 23:00, using number 3 of 3 in this round, today)\n    COULD NOT REACH SONOS: GET https://api.ws.sonos.com/control/api/v1/groups/RINCON_347E5CC00C2401400:2510551628/playback -> 504 {\"errorCode\":\"ERROR_GATEWAY_TIMEOUT\"}\n\n  Hell's Kitchen, 354 West 44th (left and right pair)\n    could not ask Sonos which group the speaker is in (GET https://api.ws.sonos.com/control/api/v1/households/Sonos_1u2ZJffnd). Falling back to the stored group.\n    could not check the play modes (GET https://api.ws.sonos.com/control/api/v1/households/Sonos). Nothing changed.\n    should be: John Coltrane Radio  at its own level per speaker   (Last service, 21:00 to 23:00, using number 1 of 4 in this round, today)\n    each speaker: Dining Room Left Speaker 32, Dining Room Right Speaker 30\n    COULD NOT REACH SONOS: GET https://api.ws.sonos.com/control/api/v1/groups/RINCON_38420B71A74201400:1336598877/playbackMetadata -> 504 {\"errorCode\":\"ERROR_GATEWAY_TIMEOUT\"}\n\n    could not ask Sonos which group the speaker is in (GET https://api.ws.sonos.com/control/api/v1/households/Sonos_ReR4TbRaS). Falling back to the stored group.\n  memory for home not refreshed; hand holds kept, baseline cleared: GET https://api.ws.sonos.com/control/api/v1/households/Sonos_ReR4TbRaSCCxvcec2ISz3jTcUL.Zpw2Aue_mYrbepPN6WcV/groups -> 5\nSaved pass ages: home:85.1d, west-harlem:81.3d, central-harlem:80.4d, hells-kitchen:82.3d\nGroup found by speaker for: home, west-harlem, central-harlem, hells-kitchen\nResult: SOMETHING NEEDS ATTENTION",
-  "written_at": "2026-11-30 02:02:57 UTC",
-  "written_at_epoch": 1796004177
+  "run": "8439",
+  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/46339707881",
+  "output_tail": "",
+  "written_at": "2026-11-30 02:17:14 UTC",
+  "written_at_epoch": 1796005034
 }
