@@ -3,17 +3,11 @@
     "day": "2026-11-29",
     "held": {},
     "morning_done": true,
-    "music": "Paul Mauriat and Friends",
+    "music": null,
     "music_held": null,
     "nameless_pending": false,
     "paused_held": true,
     "playing": false,
-    "set": {
-      "Bedroom": 13,
-      "Dressing Room": 13,
-      "Kitchen": 15,
-      "Sunroom": 9,
-      "TV Room": 0
-    }
+    "set": {}
   }
 }
