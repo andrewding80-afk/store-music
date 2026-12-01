@@ -1,12 +1,11 @@
 {
   "home": {
-    "day": "2026-11-30",
+    "day": "2026-12-01",
     "held": {},
-    "morning_done": true,
+    "morning_done": false,
     "music": "fall feels",
     "music_held": null,
-    "nameless_pending": false,
-    "paused_held": true,
+    "paused_held": false,
     "playing": false,
     "set": {
       "Bedroom": 0,
