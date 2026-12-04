@@ -3,11 +3,17 @@
     "day": "2026-12-04",
     "held": {},
     "morning_done": true,
-    "music": null,
+    "music": "TELEMANN",
     "music_held": null,
     "nameless_pending": false,
     "paused_held": false,
-    "playing": false,
-    "set": {}
+    "playing": true,
+    "set": {
+      "Bedroom": 25,
+      "Dressing Room": 25,
+      "Kitchen": 28,
+      "Sunroom": 20,
+      "TV Room": 20
+    }
   }
 }
