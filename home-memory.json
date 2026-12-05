@@ -1,12 +1,11 @@
 {
   "home": {
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "held": {},
-    "morning_done": true,
+    "morning_done": false,
     "music": "christmas vintage jazz",
     "music_held": null,
-    "nameless_pending": false,
-    "paused_held": true,
+    "paused_held": false,
     "playing": false,
     "set": {
       "Bedroom": 0,
