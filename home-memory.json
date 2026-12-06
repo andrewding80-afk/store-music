@@ -3,9 +3,9 @@
     "day": "2026-12-06",
     "held": {},
     "morning_done": true,
-    "music": null,
+    "music": "HAYDN",
     "music_held": null,
-    "nameless_pending": true,
+    "nameless_pending": false,
     "paused_held": false,
     "playing": true,
     "set": {
