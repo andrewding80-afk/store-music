@@ -281,7 +281,7 @@
           "name": "Soft open",
           "from": "11:30",
           "to": "12:30",
-          "volume": 28,
+          "volume": 33,
           "playlist_pool": [
             "Brunch Jazz",
             "Brunch Chill Jazz Mix",
@@ -293,7 +293,7 @@
           "name": "Lunch rush",
           "from": "12:30",
           "to": "14:00",
-          "volume": 28,
+          "volume": 33,
           "playlist_pool": [
             "Jazz Trumpet",
             "Instrumental Jazz Funk Mix",
@@ -306,7 +306,7 @@
           "name": "Dead stretch",
           "from": "14:00",
           "to": "16:00",
-          "volume": 28,
+          "volume": 33,
           "playlist_pool": [
             "Instrumental Jazz Standards",
             "Jazz in the Background",
@@ -319,7 +319,7 @@
           "name": "Early evening",
           "from": "16:00",
           "to": "18:00",
-          "volume": 28,
+          "volume": 33,
           "playlist_pool": [
             "Cocktail Jazz",
             "Cocktail Hour Mix",
@@ -331,7 +331,7 @@
           "name": "Dinner peak",
           "from": "18:00",
           "to": "21:00",
-          "volume": 28,
+          "volume": 33,
           "playlist_pool": [
             "Jazz Classics Blue Note Edition",
             "Jazz Classics",
@@ -343,7 +343,7 @@
           "name": "Last service",
           "from": "21:00",
           "to": "23:00",
-          "volume": 28,
+          "volume": 33,
           "playlist_pool": [
             "Feel Good Jazz",
             "Feel Good Instrumental Jazz Mix",
@@ -355,22 +355,22 @@
       ],
       "speaker_volumes": {
         "Soft open": {
-          "Dining Room 2": 32
-        },
-        "Lunch rush": {
-          "Dining Room 2": 39
-        },
-        "Dead stretch": {
-          "Dining Room 2": 32
-        },
-        "Early evening": {
           "Dining Room 2": 37
         },
+        "Lunch rush": {
+          "Dining Room 2": 44
+        },
+        "Dead stretch": {
+          "Dining Room 2": 37
+        },
+        "Early evening": {
+          "Dining Room 2": 42
+        },
         "Dinner peak": {
-          "Dining Room 2": 41
+          "Dining Room 2": 46
         },
         "Last service": {
-          "Dining Room 2": 34
+          "Dining Room 2": 39
         }
       },
       "_speaker_volumes_note": "Set 2026-09-18 by Andrew, replacing the 2026-09-14 note. THE OLD DINING ROOM IS GONE: it was removed on 2026-09-17 because it was broken, and Dining Room 2 (RINCON_38420B6A9E1001400) is now the only speaker in this store. It was mounted in its correct position on 2026-09-18, which is why it can be driven harder than the levels chosen while it sat temporarily. Andrew's instruction: minimum 32, maximum 41, same shape as before. That rescales 30 36 30 34 38 32 to 32 39 32 37 41 34, keeping the order and the gaps, including the 4 point lift from early evening into the dinner peak. ⚠️ ON TRIAL: his words were 'see how it goes today'. Judged by ear in the room, not by arithmetic. If nobody reports back, ask before treating it as settled.",
