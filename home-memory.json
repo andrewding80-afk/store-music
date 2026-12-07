@@ -1,7 +1,9 @@
 {
   "home": {
     "day": "2026-12-07",
-    "held": {},
+    "held": {
+      "Kitchen": 5
+    },
     "morning_done": true,
     "music": "COUPERIN",
     "music_held": null,
