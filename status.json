@@ -1,14 +1,14 @@
 {
-  "ok": false,
-  "result": "SOMETHING NEEDS ATTENTION",
+  "ok": true,
+  "result": "all stores as expected, nothing to do",
   "stores_switched_on_but_unreachable": [],
   "problems": [],
   "group_found_by_speaker": "home, west-harlem, central-harlem, hells-kitchen",
   "not_protected": "",
-  "token_ages": "home:92.1d, west-harlem:88.3d, central-harlem:87.4d, hells-kitchen:89.3d",
-  "run": "9124",
-  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/47732629675",
-  "output_tail": "Store music check, 2026-12-06 21:00\nMode: LIVE, changes will be made\n\n  Home (TV Room + 4)\n    the group had changed, found it again by its speaker: RINCON_B8E937E4BFAE01400:1687050710 is now RINCON_B8E937E4BFAE01400:1687050733\n    should be: Dinah Washington Radio  at its own level per speaker   (Sunday evening, 18:00 to 23:00, using number 4 of 7 in this round, today; an odd hour, so the normal music between Christmas hours)\n    each speaker: Bedroom 13, Dressing Room 13, Kitchen 15, Sunroom 9, TV Room 0\n    actually: Christmas Jazz  (not playing)\n    paused by hand today, so it stays off until midnight\n\n  West Harlem, 3600 Broadway\n    the group had changed, found it again by its speaker: RINCON_347E5C15456601400:2474565580 is now RINCON_38420B6A9E1001400:1355245531\n    should be: THPN-Mellow Jam  at its own level per speaker   (Last service, 21:00 to 23:00, using number 5 of 5 in this round, today; an odd hour, so the normal music between Christmas hours)\n    each speaker: Dining Room 2 39\n    actually: Instrumental Christmas Jazz Mix  (playing)\n    faded down over about 10 seconds\n    music: changed to 'THPN-Mellow Jam', starting from silence\n    faded up over about 20 seconds to: Dining Room 2 39\n    volume: all 1 speakers already correct\n\n  Central Harlem, 370 Malcolm X (one speaker, Dining Room)\n    the group had changed, found it again by its speaker: RINCON_347E5CC00C2401400:608897090 is now RINCON_347E5CC00C2401400:2510551628\n    should be: This Is Wynton Marsalis  at volume 32   (Last service, 21:00 to 23:00, using number 1 of 3 in this round, today; an odd hour, so the normal music between Christmas hours)\n    actually: Cozy Christmas Jazz  (playing)\n    faded down over about 10 seconds\n    music: changed to 'This Is Wynton Marsalis', starting from silence\n    faded up over about 20 seconds to: Dining Room 32\n    volume: already 32\n\n  Hell's Kitchen, 354 West 44th (left and right pair)\n    should be: FOH Jazz  at its own level per speaker   (Last service, 21:00 to 23:00, using number 4 of 4 in this round, today; an odd hour, so the normal music between Christmas hours)\n    each speaker: Dining Room Left Speaker 32, Dining Room Right Speaker 30\n    actually: A Very Jazzy Christmas - Jazz Christmas  (playing)\n    faded down over about 10 seconds\n    FAILED to change the music: POST https://api.ws.sonos.com/control/api/v1/groups/RINCON_38420B71A74201400:1336598877/favorites -> 499 {\"_objectType\":\"globalError\",\"errorCode\":\"ERROR_PLAYBACK_NO_CONTENT\",\"reason\":\"No tracks added to queue\"}\n    volume: Dining Room Left Speaker 0 -> 32\n    volume: Dining Room Right Speaker 0 -> 30\n\nSaved pass ages: home:92.1d, west-harlem:88.3d, central-harlem:87.4d, hells-kitchen:89.3d\nGroup found by speaker for: home, west-harlem, central-harlem, hells-kitchen\nResult: SOMETHING NEEDS ATTENTION",
-  "written_at": "2026-12-07 02:02:11 UTC",
-  "written_at_epoch": 1796608931
+  "token_ages": "home:92.2d, west-harlem:88.3d, central-harlem:87.5d, hells-kitchen:89.3d",
+  "run": "9126",
+  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/47736029220",
+  "output_tail": "",
+  "written_at": "2026-12-07 02:30:42 UTC",
+  "written_at_epoch": 1796610642
 }
