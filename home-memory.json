@@ -5,17 +5,17 @@
       "Kitchen": 5
     },
     "morning_done": true,
-    "music": "COUPERIN",
+    "music": "Vocal Christmas Jazz Mix",
     "music_held": null,
     "nameless_pending": false,
     "paused_held": false,
     "playing": true,
     "set": {
-      "Bedroom": 25,
-      "Dressing Room": 25,
+      "Bedroom": 18,
+      "Dressing Room": 18,
       "Kitchen": 28,
-      "Sunroom": 20,
-      "TV Room": 20
+      "Sunroom": 14,
+      "TV Room": 0
     }
   }
 }
