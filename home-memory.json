@@ -8,6 +8,12 @@
     "nameless_pending": false,
     "paused_held": false,
     "playing": false,
-    "set": {}
+    "set": {
+      "Bedroom": 0,
+      "Dressing Room": 18,
+      "Kitchen": 28,
+      "Sunroom": 14,
+      "TV Room": 0
+    }
   }
 }
