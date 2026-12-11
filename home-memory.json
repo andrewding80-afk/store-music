@@ -1,7 +1,9 @@
 {
   "home": {
     "day": "2026-12-11",
-    "held": {},
+    "held": {
+      "Sunroom": 5
+    },
     "morning_done": true,
     "music": "HANDEL",
     "music_held": null,
@@ -12,7 +14,7 @@
       "Bedroom": 25,
       "Dressing Room": 25,
       "Kitchen": 28,
-      "Sunroom": 20,
+      "Sunroom": 5,
       "TV Room": 20
     }
   }
