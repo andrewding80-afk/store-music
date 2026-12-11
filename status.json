@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "result": "6 changes made",
+  "result": "all stores as expected, nothing to do",
   "stores_switched_on_but_unreachable": [],
   "problems": [],
   "group_found_by_speaker": "home, west-harlem, central-harlem, hells-kitchen",
   "not_protected": "",
-  "token_ages": "home:95.8d, west-harlem:91.9d, central-harlem:91.1d, hells-kitchen:92.9d",
-  "run": "9479",
-  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/48599788443",
+  "token_ages": "home:96.6d, west-harlem:92.8d, central-harlem:91.9d, hells-kitchen:93.8d",
+  "run": "9562",
+  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/48790165035",
   "output_tail": "",
-  "written_at": "2026-12-10 17:03:01 UTC",
-  "written_at_epoch": 1796922181
+  "written_at": "2026-12-11 13:15:24 UTC",
+  "written_at_epoch": 1796994924
 }
