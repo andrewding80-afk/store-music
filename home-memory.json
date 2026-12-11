@@ -1,12 +1,11 @@
 {
   "home": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "held": {},
-    "morning_done": true,
+    "morning_done": false,
     "music": "Peggy Lee Radio",
     "music_held": null,
-    "nameless_pending": false,
-    "paused_held": true,
+    "paused_held": false,
     "playing": false,
     "set": {
       "Bedroom": 0,
