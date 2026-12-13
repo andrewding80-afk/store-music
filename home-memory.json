@@ -12,8 +12,8 @@
     "music": "MOZART",
     "music_held": "MOZART",
     "nameless_pending": false,
-    "paused_held": false,
-    "playing": true,
+    "paused_held": true,
+    "playing": false,
     "set": {
       "Bedroom": 12,
       "Dressing Room": 28,
