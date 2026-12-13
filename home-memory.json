@@ -1,18 +1,25 @@
 {
   "home": {
     "day": "2026-12-13",
-    "held": {},
-    "morning_done": false,
-    "music": "Paul Mauriat and Friends",
-    "music_held": null,
+    "held": {
+      "Bedroom": 12,
+      "Dressing Room": 28,
+      "Kitchen": 30,
+      "Sunroom": 25,
+      "TV Room": 12
+    },
+    "morning_done": true,
+    "music": "MOZART",
+    "music_held": "MOZART",
+    "nameless_pending": false,
     "paused_held": false,
-    "playing": false,
+    "playing": true,
     "set": {
-      "Bedroom": 0,
-      "Dressing Room": 18,
-      "Kitchen": 20,
-      "Sunroom": 14,
-      "TV Room": 0
+      "Bedroom": 12,
+      "Dressing Room": 28,
+      "Kitchen": 30,
+      "Sunroom": 25,
+      "TV Room": 12
     }
   }
 }
