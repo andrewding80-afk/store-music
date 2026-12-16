@@ -7,10 +7,10 @@
   ],
   "group_found_by_speaker": "home, west-harlem, central-harlem, hells-kitchen",
   "not_protected": "",
-  "token_ages": "home:100.6d, west-harlem:96.8d, central-harlem:95.9d, hells-kitchen:97.8d",
-  "run": "9953",
-  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/49551514199",
-  "output_tail": "Store music check, 2026-12-15 08:30\nMode: LIVE, changes will be made\n\n  Home (TV Room + 4): closed, nothing should be playing\n    the group had changed, found it again by its speaker: RINCON_B8E937E4BFAE01400:1687050710 is now RINCON_B8E937E4BFAE01400:1687050733\n    already quiet\n\n  West Harlem, 3600 Broadway: closed, nothing should be playing\n    could not ask Sonos which group the speaker is in (GET https://api.ws.sonos.com/control/api/v1/households/Sonos_SzUwLjISk). Falling back to the stored group.\n    COULD NOT REACH SONOS: GET https://api.ws.sonos.com/control/api/v1/groups/RINCON_347E5C15456601400:2474565580/playback -> 410 {\"errorCode\":\"ERROR_RESOURCE_GONE\"}\n\n  Central Harlem, 370 Malcolm X (one speaker, Dining Room): closed, nothing should be playing\n    the group had changed, found it again by its speaker: RINCON_347E5CC00C2401400:608897090 is now RINCON_347E5CC00C2401400:2163485956\n    already quiet\n\n  Hell's Kitchen, 354 West 44th (left and right pair): closed, nothing should be playing\n    already quiet\n\nSaved pass ages: home:100.6d, west-harlem:96.8d, central-harlem:95.9d, hells-kitchen:97.8d\nGroup found by speaker for: home, west-harlem, central-harlem, hells-kitchen\nResult: SOMETHING NEEDS ATTENTION",
-  "written_at": "2026-12-15 13:30:34 UTC",
-  "written_at_epoch": 1797341434
+  "token_ages": "home:101.4d, west-harlem:97.6d, central-harlem:96.7d, hells-kitchen:98.6d",
+  "run": "10034",
+  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/49764516537",
+  "output_tail": "Store music check, 2026-12-16 04:30\nMode: LIVE, changes will be made\n\n  Home (TV Room + 4): closed, nothing should be playing\n    the group had changed, found it again by its speaker: RINCON_B8E937E4BFAE01400:1687050710 is now RINCON_B8E937E4BFAE01400:1687050733\n    already quiet\n\n  West Harlem, 3600 Broadway: closed, nothing should be playing\n    could not ask Sonos which group the speaker is in (GET https://api.ws.sonos.com/control/api/v1/households/Sonos_SzUwLjISk). Falling back to the stored group.\n    COULD NOT REACH SONOS: GET https://api.ws.sonos.com/control/api/v1/groups/RINCON_347E5C15456601400:2474565580/playback -> 410 {\"errorCode\":\"ERROR_RESOURCE_GONE\"}\n\n  Central Harlem, 370 Malcolm X (one speaker, Dining Room): closed, nothing should be playing\n    the group had changed, found it again by its speaker: RINCON_347E5CC00C2401400:608897090 is now RINCON_347E5CC00C2401400:2163485956\n    already quiet\n\n  Hell's Kitchen, 354 West 44th (left and right pair): closed, nothing should be playing\n    already quiet\n\nSaved pass ages: home:101.4d, west-harlem:97.6d, central-harlem:96.7d, hells-kitchen:98.6d\nGroup found by speaker for: home, west-harlem, central-harlem, hells-kitchen\nResult: SOMETHING NEEDS ATTENTION",
+  "written_at": "2026-12-16 09:30:40 UTC",
+  "written_at_epoch": 1797413440
 }
