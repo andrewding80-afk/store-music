@@ -677,7 +677,7 @@ def point_at_the_live_group(store):
         found = sonos.group_for_speaker(store['id'], store['household'], speaker)
     except Exception as exc:
         return ('    could not ask Sonos which group the speaker is in (%s). '
-                'Falling back to the stored group.' % str(exc)[:70])
+                'Falling back to the stored group.' % sonos.short_error(exc))
     if not found:
         return ('    NOTE: speaker %s is not in any group right now, so the stored '
                 'group is being used and may be stale.' % speaker)

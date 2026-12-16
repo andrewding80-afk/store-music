@@ -21,6 +21,8 @@ import subprocess
 import sys
 import time
 
+import alerts
+
 REPO = '/Users/andrewding/Documents/store-music'
 BRANCH = 'status'
 STALE_AFTER = 30 * 3600          # the job writes at least daily, so a day and a bit
@@ -98,10 +100,32 @@ def decide():
         'speaker flapping. %s' % (bad_in_a_row, detail))
 
 
+def bad_since():
+    """When the current run of bad verdicts began (epoch), or None."""
+    since = None
+    for v in published_verdicts():
+        if v.get('ok') is not False:
+            break
+        since = v.get('written_at_epoch') or since
+    return since
+
+
+def report():
+    """(state, faults, since_epoch) for the push: plain facts, no log text."""
+    state, _message = decide()
+    status = latest_status()
+    faults = alerts.build_faults(state, status) if state != 'OK' else []
+    return state, faults, (bad_since() if state == 'FAULT' else None)
+
+
 def main():
     state, message = decide()
     print('%s: %s' % (state, message))
     if state == 'OK':
+        # Healthy for real (not merely a damped bad run): forget what was told, so a
+        # recurrence is told again. A damped bad run keeps the memory.
+        if (latest_status() or {}).get('ok'):
+            alerts.save({})
         return 0
     status = latest_status() or {}
     tail = status.get('output_tail') or ''

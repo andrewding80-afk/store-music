@@ -15,6 +15,7 @@ No outside libraries. Standard library only, matching the rest of Andrew's code.
 """
 
 import json
+import re
 import os
 import time
 import urllib.error
@@ -51,6 +52,23 @@ def _request(url, method='GET', body=None, headers=None):
         raise SonosError('%s %s -> %s %s' % (method, url, e.code, detail))
     except urllib.error.URLError as e:
         raise SonosError('could not reach %s: %s' % (url, e.reason))
+
+
+def short_error(exc):
+    """The part of a Sonos error that says what went wrong: 'HTTP 410 ERROR_RESOURCE_GONE'.
+
+    Added 2026-12-16: the household lookup error was cut at 70 characters, which kept the
+    web address and dropped the answer, so West Harlem failed for four days with no reason
+    on record.
+    """
+    text = str(exc)
+    m = re.search(r'-> (\d{3}) (.*)', text, re.S)
+    if m:
+        code = re.search(r'"errorCode":"([A-Z_]+)"', m.group(2))
+        reason = re.search(r'"reason":"([^"]{1,60})', m.group(2))
+        return 'HTTP %s %s' % (m.group(1), (code.group(1) if code else '') + (' ' + reason.group(1) if reason else ''))
+    m = re.search(r'could not reach \S+: (.*)', text)
+    return ('no answer: ' + m.group(1)[:60]) if m else text[-70:]
 
 
 def _secrets():
