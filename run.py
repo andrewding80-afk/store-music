@@ -676,6 +676,8 @@ def point_at_the_live_group(store):
     try:
         found = sonos.group_for_speaker(store['id'], store['household'], speaker)
     except Exception as exc:
+        if sonos.is_gone(exc):
+            return rediscover_household(store, speaker)
         return ('    could not ask Sonos which group the speaker is in (%s). '
                 'Falling back to the stored group.' % sonos.short_error(exc))
     if not found:
@@ -687,6 +689,28 @@ def point_at_the_live_group(store):
         return ('    the group had changed, found it again by its speaker: %s is now %s'
                 % (was, found))
     return None
+
+
+def rediscover_household(store, speaker):
+    """The stored household id is gone at Sonos (410/404): find the new one by the speaker.
+
+    Added 2026-12-16 after West Harlem's household answered 410 from 12 Dec. Uses the
+    household for this run only (the secret itself is never changed). If no household
+    this store's token can see holds the speaker, says so in a line the alert reads as
+    HOUSEHOLD GONE. Ids are never printed.
+    """
+    try:
+        hid, gid, seen = sonos.find_household_for_speaker(store['id'], speaker)
+    except Exception as exc:
+        return ('    HOUSEHOLD GONE: the stored Sonos household no longer exists and the '
+                'households could not be listed (%s).' % sonos.short_error(exc))
+    if not hid:
+        return ('    HOUSEHOLD GONE: the stored Sonos household no longer exists and none of '
+                'the %d this store can see holds the speaker.' % seen)
+    store['household'], store['group'] = hid, gid
+    return ("    %s's Sonos system has a new id; found it by its speaker "
+            '(%d household%s visible).' % (store.get('name') or store['id'].title(),
+                                          seen, '' if seen == 1 else 's'))
 
 
 def remember_house(s):

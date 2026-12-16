@@ -39,6 +39,11 @@ def describe(problem):
     if 'COULD NOT BE CHECKED AT ALL' in reason:
         return (key_store + '--unchecked',
                 'Music at %s could not be checked at all.' % name)
+    if 'HOUSEHOLD GONE' in reason:
+        return (key_store + '--household-gone',
+                'Music at %s is not playing. The speaker is online but no longer in the Sonos '
+                'account the music job uses. Someone may have set it up again in the Sonos app '
+                'under a different account.' % name)
     if 'COULD NOT REACH SONOS' in reason or 'NOT REACHABLE' in reason:
         return (key_store + '--unreachable',
                 "Music at %s is not playing. Sonos cannot reach the shop's speaker, "
@@ -69,6 +74,9 @@ def build_faults(state, status, since_epoch=None):
     for name in status.get('stores_switched_on_but_unreachable') or []:
         key, sentence = describe('%s: NOT REACHABLE' % name)
         found.setdefault(key, sentence)
+    # A store whose household is gone also fails to reach Sonos; tell that once, not twice.
+    for k in [k for k in found if k.endswith('--household-gone')]:
+        found.pop(k[:-len('--household-gone')] + '--unreachable', None)
     if not found:
         found['job--other'] = 'The store music job reported a problem.'
     return [{'key': k, 'sentence': s} for k, s in sorted(found.items())]
@@ -80,7 +88,9 @@ def message(faults, since_epoch=None):
     lines = [f['sentence'] for f in faults]
     kinds = ' '.join(f['key'] for f in faults)
     lines.append('It has been failing%s. The job retries every 15 minutes and has not recovered.' % since)
-    if 'unreachable' in kinds:
+    if 'household-gone' in kinds:
+        lines.append('Needed from you: one Sonos sign-in for that shop to reconnect.')
+    elif 'unreachable' in kinds:
         lines.append('Needed from you: ask the shop to check the Sonos speaker is plugged in and on Wi-Fi.')
     elif 'job--stopped' in kinds or 'status--unreadable' in kinds:
         lines.append('Needed from you: nothing yet. I will look at it from the Mac mini.')

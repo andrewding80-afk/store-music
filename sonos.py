@@ -228,6 +228,33 @@ def group_for_speaker(store_id, household, speaker_id):
     return None
 
 
+def is_gone(exc):
+    """True for a Sonos answer meaning the household or group id no longer exists (410 or 404)."""
+    return bool(re.search(r'-> (410|404)\b', str(exc)))
+
+
+def find_household_for_speaker(store_id, speaker_id):
+    """Look through every household this store's token can see for the one holding the speaker.
+
+    Added 2026-12-16: West Harlem's stored household id started answering 410 (the system
+    was reset or re-set-up). Returns (household_id, group_id, households_seen). household_id
+    is None when no visible household has the speaker. Raises SonosError if households cannot
+    be listed at all.
+    """
+    seen = households(store_id)
+    for h in seen:
+        hid = h.get('id')
+        if not hid:
+            continue
+        try:
+            gid = group_for_speaker(store_id, hid, speaker_id)
+        except SonosError:
+            continue
+        if gid:
+            return hid, gid, len(seen)
+    return None, None, len(seen)
+
+
 def favourites(store_id, household):
     url = '%s/households/%s/favorites' % (API, household)
     return _request(url, headers=_auth_headers(store_id)).get('items', [])
