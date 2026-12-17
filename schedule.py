@@ -249,6 +249,21 @@ def _deck_for(name, pool, cycle):
     return deck
 
 
+def next_start(cfg, now, store=None, limit_hours=48):
+    """The next moment a slot says music should play, found minute by minute.
+
+    Used to say how long a hand-started piece of music is left alone after the night stop.
+    Falls back to the same time tomorrow at nine if nothing is found.
+    """
+    from datetime import timedelta
+    t = now.replace(second=0, microsecond=0) + timedelta(minutes=1)
+    for _ in range(limit_hours * 60):
+        if current_slot(cfg, t, store) is not None:
+            return t
+        t += timedelta(minutes=1)
+    return now.replace(hour=9, minute=0, second=0, microsecond=0) + timedelta(days=1)
+
+
 def decide(cfg, now, store=None):
     """What should be playing, and why.
 

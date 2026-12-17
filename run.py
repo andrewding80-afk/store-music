@@ -428,6 +428,28 @@ def check_store(cfg, store, now, live):
     if not want['playing']:
         lines.append('  %s: closed, nothing should be playing' % label)
 
+        # Andrew, 2026-12-17: if the music is turned back on by hand after the night stop,
+        # the job does not turn it off again. Hands off until the next scheduled start.
+        mem = store.get('_mem') if keeps_hand_changes(store) else None
+        if mem is not None and live and not schedule.not_connected(store):
+            try:
+                if hand.hands_off_active(mem, now) or mem.get('night_stopped'):
+                    st = sonos.playback_status(store['id'], store['group'])
+                    on = st.get('playbackState') == 'PLAYBACK_STATE_PLAYING'
+                    if hand.hands_off_active(mem, now) and on:
+                        lines.append('    Home: music left on by hand; leaving it alone until %s'
+                                     % mem['hands_off_until'][:16].replace('T', ' '))
+                        return lines, trouble, pending, acted
+                    if hand.hands_off_active(mem, now):
+                        pass                    # off again by hand or by itself: nothing to do
+                    elif hand.find_hand_on(mem, on, schedule.next_start(cfg, now, store)):
+                        lines.append('    Home: music turned on by hand after the night stop; '
+                                     'leaving it alone until %s'
+                                     % mem['hands_off_until'][:16].replace('T', ' '))
+                        return lines, trouble, pending, acted
+            except sonos.SonosError:
+                pass                            # the normal path below reports it
+
         # Home: every speaker back in the group, every run through the night.
         if keeps_hand_changes(store) and live and not schedule.not_connected(store):
             try:
@@ -453,6 +475,8 @@ def check_store(cfg, store, now, live):
 
         if state.get('playbackState') != 'PLAYBACK_STATE_PLAYING':
             lines.append('    already quiet')
+            if mem is not None and live:
+                hand.note_off_period(mem)
             return lines, trouble, pending, acted
 
         if not live:
@@ -464,12 +488,16 @@ def check_store(cfg, store, now, live):
             sonos.pause(store['id'], store['group'])
             lines.append('    stopped it')
             acted.append('stopped the music, outside hours')
+            if mem is not None:
+                hand.note_off_period(mem)
             restore_levels(store, was, lines)
         except sonos.SonosError as e:
             lines.append('    FAILED to stop it: %s' % e)
             trouble = True
         return lines, trouble, pending, acted
 
+    if keeps_hand_changes(store) and store.get('_mem') is not None and live:
+        hand.end_off_period(store['_mem'])      # a slot that wants music ends any hands-off
     lines.append('  %s' % label)
     # Don't print a group volume for a store that sets each speaker separately: that
     # number is not used and someone would eventually "correct" the speakers to match

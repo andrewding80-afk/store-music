@@ -17,11 +17,18 @@ nobody chose.
 
 Nothing here talks to Sonos. run.py does the reading and setting; memory.py the storing.
 """
+from datetime import datetime
 
 
 def fresh(day):
     return {'day': day, 'held': {}, 'set': {}, 'music': None, 'playing': False,
-            'music_held': None, 'paused_held': False, 'morning_done': False}
+            'music_held': None, 'paused_held': False, 'morning_done': False,
+            'night_stopped': False, 'hands_off_until': None}
+
+
+# The two off-period fields outlive midnight: the closed hours at home start at midnight,
+# which is also when the day turns and everything else is forgotten.
+OFF_PERIOD_KEYS = ('night_stopped', 'hands_off_until')
 
 
 def start_day(mem, day):
@@ -31,7 +38,11 @@ def start_day(mem, day):
     midnight, which is when Andrew asked for the reset.
     """
     if not mem or mem.get('day') != day:
-        return fresh(day), True
+        out = fresh(day)
+        for key in OFF_PERIOD_KEYS:
+            if mem and key in mem:
+                out[key] = mem[key]
+        return out, True
     out = fresh(day)
     out.update(mem)
     return out, False
@@ -96,3 +107,37 @@ def remember(mem, actual, container, is_playing):
     mem['set'] = dict(actual)
     mem['music'] = container
     mem['playing'] = bool(is_playing)
+
+
+def hands_off_active(mem, now):
+    """True while music turned on by hand after the night stop is to be left alone."""
+    until = (mem or {}).get('hands_off_until')
+    if not until:
+        return False
+    try:
+        return now < datetime.fromisoformat(until)
+    except Exception:
+        return False
+
+
+def note_off_period(mem):
+    """The job has seen the house quiet (or stopped it itself) in a closed period."""
+    mem['night_stopped'] = True
+
+
+def find_hand_on(mem, is_playing, next_start):
+    """Music playing in a closed period after the job's own stop was put on by a person.
+
+    The job never starts music in a closed period, so once it has stopped it (or found it
+    quiet) anything playing is a hand. Sets hands_off_until to the next scheduled start.
+    Returns True the first time it is seen, so the caller logs once.
+    """
+    if not is_playing or not mem.get('night_stopped') or mem.get('hands_off_until'):
+        return False
+    mem['hands_off_until'] = next_start.isoformat()
+    return True
+
+
+def end_off_period(mem):
+    mem['night_stopped'] = False
+    mem['hands_off_until'] = None
