@@ -1,20 +1,21 @@
 {
   "home": {
     "day": "2026-12-17",
-    "hands_off_until": "2026-12-17T09:00:00-05:00",
+    "hands_off_until": null,
     "held": {},
-    "morning_done": false,
-    "music": "Christmas Peaceful Piano",
+    "morning_done": true,
+    "music": "CHOPIN",
     "music_held": null,
-    "night_stopped": true,
+    "nameless_pending": false,
+    "night_stopped": false,
     "paused_held": false,
-    "playing": false,
+    "playing": true,
     "set": {
-      "Bedroom": 14,
-      "Dressing Room": 33,
-      "Kitchen": 24,
-      "Sunroom": 30,
-      "TV Room": 19
+      "Bedroom": 25,
+      "Dressing Room": 25,
+      "Kitchen": 28,
+      "Sunroom": 0,
+      "TV Room": 20
     }
   }
 }
