@@ -1,14 +1,14 @@
 {
   "home": {
     "day": "2026-12-17",
-    "hands_off_until": null,
+    "hands_off_until": "2026-12-17T09:00:00-05:00",
     "held": {},
     "morning_done": false,
     "music": "Christmas Peaceful Piano",
     "music_held": null,
     "night_stopped": true,
     "paused_held": false,
-    "playing": false,
+    "playing": true,
     "set": {
       "Bedroom": 14,
       "Dressing Room": 33,
