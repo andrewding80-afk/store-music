@@ -1,10 +1,12 @@
 {
   "home": {
     "day": "2026-12-17",
+    "hands_off_until": null,
     "held": {},
     "morning_done": false,
     "music": "Christmas Peaceful Piano",
     "music_held": null,
+    "night_stopped": true,
     "paused_held": false,
     "playing": false,
     "set": {
