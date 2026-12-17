@@ -1,17 +1,14 @@
 {
-  "ok": false,
-  "result": "SOMETHING NEEDS ATTENTION",
+  "ok": true,
+  "result": "all stores as expected, nothing to do",
   "stores_switched_on_but_unreachable": [],
-  "problems": [
-    "West Harlem, 3600 Broadway: COULD NOT REACH SONOS",
-    "West Harlem, 3600 Broadway: HOUSEHOLD GONE"
-  ],
+  "problems": [],
   "group_found_by_speaker": "home, west-harlem, central-harlem, hells-kitchen",
   "not_protected": "",
-  "token_ages": "home:102.0d, west-harlem:98.1d, central-harlem:97.3d, hells-kitchen:99.1d",
-  "run": "10086",
-  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/49912592307",
-  "output_tail": "Store music check, 2026-12-16 16:45\nMode: LIVE, changes will be made\n\n  Home (TV Room + 4)\n    the group had changed, found it again by its speaker: RINCON_B8E937E4BFAE01400:1687050710 is now RINCON_B8E937E4BFAE01400:1687050733\n    should be: TELEMANN  at its own level per speaker   (Daytime, Tue to Thu, 09:00 to 18:00, using number 10 of 10 in this round, today)\n    each speaker: Bedroom 25, Dressing Room 25, Kitchen 28, Sunroom 0, TV Room 20\n    actually: TELEMANN  (playing)\n    music: already correct\n    volume: all 5 speakers already correct\n\n  West Harlem, 3600 Broadway\n    HOUSEHOLD GONE: the stored Sonos household no longer exists and none of the 0 this store can see holds the speaker.\n    could not check the play modes (GET https://api.ws.sonos.com/control/api/v1/households/Sonos). Nothing changed.\n    should be: Christmas Cocktail Jazz  at its own level per speaker   (Early evening, 16:00 to 18:00, using this system's own Christmas list, an even hour, so Christmas this hour and the slot's normal music the next)\n    each speaker: Dining Room 2 42\n    COULD NOT REACH SONOS: GET https://api.ws.sonos.com/control/api/v1/groups/RINCON_347E5C15456601400:2474565580/playbackMetadata -> 410 {\"errorCode\":\"ERROR_RESOURCE_GONE\"}\n\n  Central Harlem, 370 Malcolm X (one speaker, Dining Room)\n    the group had changed, found it again by its speaker: RINCON_347E5CC00C2401400:608897090 is now RINCON_347E5CC00C2401400:2163485956\n    should be: Vocal Christmas Jazz Mix  at volume 34   (Early evening, 16:00 to 18:00, using this system's own Christmas list, an even hour, so Christmas this hour and the slot's normal music the next)\n    actually: Vocal Christmas Jazz Mix  (playing)\n    music: already correct\n    volume: already 34\n\n  Hell's Kitchen, 354 West 44th (left and right pair)\n    should be: Christmas Jazz \ud83c\udf84 Instrumental Vintage Classics 2026  at its own level per speaker   (Early evening, 16:00 to 18:00, using this system's own Christmas list, an even hour, so Christmas this hour and the slot's normal music the next)\n    each speaker: Dining Room Left Speaker 34, Dining Room Right Speaker 32\n    actually: Christmas Jazz \ud83c\udf84 Instrumental Vintage Classics 2026  (playing)\n    music: already correct\n    volume: all 2 speakers already correct\n\nSaved pass ages: home:102.0d, west-harlem:98.1d, central-harlem:97.3d, hells-kitchen:99.1d\nGroup found by speaker for: home, west-harlem, central-harlem, hells-kitchen\nResult: SOMETHING NEEDS ATTENTION",
-  "written_at": "2026-12-16 21:45:39 UTC",
-  "written_at_epoch": 1797457539
+  "token_ages": "home:102.7d, west-harlem:98.8d, central-harlem:98.0d, hells-kitchen:99.8d",
+  "run": "10158",
+  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/50079454774",
+  "output_tail": "",
+  "written_at": "2026-12-17 14:45:53 UTC",
+  "written_at_epoch": 1797518753
 }
