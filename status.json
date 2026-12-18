@@ -1,16 +1,14 @@
 {
-  "ok": false,
-  "result": "SOMETHING NEEDS ATTENTION",
+  "ok": true,
+  "result": "all stores as expected, nothing to do",
   "stores_switched_on_but_unreachable": [],
-  "problems": [
-    "Home (TV Room + 4): COULD NOT REACH SONOS"
-  ],
+  "problems": [],
   "group_found_by_speaker": "home, west-harlem, central-harlem, hells-kitchen",
   "not_protected": "",
   "token_ages": "home:103.9d, west-harlem:100.1d, central-harlem:99.2d, hells-kitchen:101.1d",
-  "run": "10283",
-  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/50379677244",
-  "output_tail": "Store music check, 2026-12-18 15:15\nMode: LIVE, changes will be made\n\n  Home (TV Room + 4)\n    the group had changed, found it again by its speaker: RINCON_B8E937E4BFAE01400:1687050710 is now RINCON_B8E937E4BFAE01400:1687050733\n    should be: BACH  at its own level per speaker   (Daytime, Mon and Fri, 09:00 to 18:00, using number 2 of 10 in this round, today)\n    each speaker: Bedroom 25, Dressing Room 25, Kitchen 28, Sunroom 20, TV Room 20\n    COULD NOT REACH SONOS: GET https://api.ws.sonos.com/control/api/v1/groups/RINCON_B8E937E4BFAE01400:1687050733/playbackMetadata -> 502 <html>\n<head><title>502 Bad Gateway</title></head>\n<body>\n<center><h1>502 Bad Gateway</h1></center>\n</body>\n</html>\n\n\n  West Harlem, 3600 Broadway\n    the group had changed, found it again by its speaker: RINCON_38420B6A9E1001400:2439140249 is now RINCON_38420B6A9E1001400:210015210\n    could not check the play modes (GET https://api.ws.sonos.com/control/api/v1/households/Sonos). Nothing changed.\n    should be: Jazz in the Background  at its own level per speaker   (Dead stretch, 14:00 to 16:00, using number 2 of 5 in this round, today; an odd hour, so the normal music between Christmas hours)\n    each speaker: Dining Room 2 37\n    actually: Vocal Christmas Jazz Mix  (playing)\n    faded down over about 10 seconds\n    music: changed to 'Jazz in the Background', starting from silence\n    faded up over about 20 seconds to: Dining Room 2 37\n    volume: all 1 speakers already correct\n\n  Central Harlem, 370 Malcolm X (one speaker, Dining Room)\n    the group had changed, found it again by its speaker: RINCON_347E5CC00C2401400:608897090 is now RINCON_347E5CC00C2401400:2163485956\n    should be: Instrumental Jazz Mix  at volume 35   (Dead stretch, 14:00 to 16:00, using number 1 of 3 in this round, today; an odd hour, so the normal music between Christmas hours)\n    actually: Smooth Jazz Christmas  (playing)\n    faded down over about 10 seconds\n    music: changed to 'Instrumental Jazz Mix', starting from silence\n    faded up over about 20 seconds to: Dining Room 35\n    volume: already 35\n\n  Hell's Kitchen, 354 West 44th (left and right pair)\n    should be: Bill Evans Trio Radio  at its own level per speaker   (Dead stretch, 13:30 to 16:00, using number 2 of 5 in this round, today; an odd hour, so the normal music between Christmas hours)\n    each speaker: Dining Room Left Speaker 30, Dining Room Right Speaker 28\n    actually: OLD CHRISTMAS JAZZY SONG  (playing)\n    faded down over about 10 seconds\n    music: changed to 'Bill Evans Trio Radio', starting from silence\n    faded up over about 20 seconds to: Dining Room Left Speaker 30, Dining Room Right Speaker 28\n    volume: all 2 speakers already correct\n\nSaved pass ages: home:103.9d, west-harlem:100.1d, central-harlem:99.2d, hells-kitchen:101.1d\nGroup found by speaker for: home, west-harlem, central-harlem, hells-kitchen\nResult: SOMETHING NEEDS ATTENTION",
-  "written_at": "2026-12-18 20:18:44 UTC",
-  "written_at_epoch": 1797625124
+  "run": "10284",
+  "run_url": "https://github.com/andrewding80-afk/store-music/actions/runs/50382237508",
+  "output_tail": "",
+  "written_at": "2026-12-18 20:30:46 UTC",
+  "written_at_epoch": 1797625846
 }
