@@ -3,18 +3,19 @@
     "day": "2026-12-19",
     "hands_off_until": null,
     "held": {},
-    "morning_done": false,
-    "music": "Christmas Peaceful Piano",
+    "morning_done": true,
+    "music": "CHOPIN",
     "music_held": null,
-    "night_stopped": true,
+    "nameless_pending": false,
+    "night_stopped": false,
     "paused_held": false,
-    "playing": false,
+    "playing": true,
     "set": {
-      "Bedroom": 0,
-      "Dressing Room": 18,
-      "Kitchen": 20,
-      "Sunroom": 14,
-      "TV Room": 0
+      "Bedroom": 20,
+      "Dressing Room": 25,
+      "Kitchen": 28,
+      "Sunroom": 20,
+      "TV Room": 20
     }
   }
 }
