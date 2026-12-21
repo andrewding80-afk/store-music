@@ -4,12 +4,18 @@
     "hands_off_until": null,
     "held": {},
     "morning_done": false,
-    "music": null,
+    "music": "Christmas Jazz",
     "music_held": null,
     "nameless_pending": false,
     "night_stopped": true,
     "paused_held": false,
     "playing": false,
-    "set": {}
+    "set": {
+      "Bedroom": 0,
+      "Dressing Room": 13,
+      "Kitchen": 15,
+      "Sunroom": 9,
+      "TV Room": 0
+    }
   }
 }
