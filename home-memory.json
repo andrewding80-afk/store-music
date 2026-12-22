@@ -1,14 +1,13 @@
 {
   "home": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "hands_off_until": null,
     "held": {},
-    "morning_done": true,
+    "morning_done": false,
     "music": "Vocal Christmas Jazz Mix",
     "music_held": null,
-    "nameless_pending": false,
-    "night_stopped": false,
-    "paused_held": true,
+    "night_stopped": true,
+    "paused_held": false,
     "playing": false,
     "set": {
       "Bedroom": 0,
